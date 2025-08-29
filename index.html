@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS: Curso practico avanzado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo">HTML & CSS: Curso practico avanzado </h1>
+        <div class="acciones">
+            <button onclick="ordenarContenido()">Ordenar Contenido</button>
+            <button onclick="cambiarTitulo()">Cambiar Titulo</button>
+            <button onclick="cambiarColorDescripcion()">Cambiar Color de la Descripcion</button>
+            <button onclick="agregarImagen()">Agregar Imagen</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Datos del libro</h2>
+            <ul>
+                <li><b>Titulo:</b> HTML & CSS: Curso practico avanzado</li>
+                <li><b>Autor:</b> Sergio Lujan Mora</li>
+                <li><b>Editorial:</b> Publicaciones Altaria</li>
+                <li><b>Año:</b> 2025</li>
+            </ul>
+            <div id="contenedor-imagen"></div>
+        </section>
+
+        <section class="descripcion">
+            <h2 id="subtitulo">Descripcion del libro</h2>
+            <p id="texto-descripcion">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                when an unknown printer took a galley of type and scrambled it to make a type specimen
+                book. It has survived not only five centuries, but also the leap into electronic
+                typesetting, remaining essentially unchanged. It was popularised in the 1960s with
+                the release of Letraset sheets containing Lorem Ipsum passages, and more recently with
+                desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+            </p>
+        </section>
+
+        <section class="contenido-libro">
+            <h2>Contenido del libro</h2>
+            <div id="contenido" class="columnas">
+                <div>Capitulo 1: Introduccion</div>
+                <div>Capitulo 2: Conceptos basicos</div>
+                <div>Capitulo 3: Ejemplos practicos</div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
